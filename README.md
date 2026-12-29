@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://clipz8000-crypto.github.io/kizzy-app/"><img src="banner.gif" width="680" alt="Kizzy, a blocky bear in a fur hat, next to his name"></a>
+<a href="https://clipz8000-crypto.github.io/kizzy-app/"><img src="banner.gif" width="680" alt="Kizzy, a white bear in a fur hat, next to his name"></a>
 
 # Say it. The bear does it.
 
@@ -8,7 +8,7 @@ Kizzy lives on your Windows PC. Tell him to clip that, start a poll or put a son
 
 ### [Download Kizzy, free](https://github.com/clipz8000-crypto/kizzy-app/releases/latest/download/KizzyAI-Setup.exe)
 
-Windows 10 and 11, 21 MB. Version 29.0
+Windows 10 and 11, 21 MB. Version 30.1
 
 [Website](https://clipz8000-crypto.github.io/kizzy-app/)&emsp;[Discord](https://discord.gg/CESDuYUrhV)&emsp;[Plans](#plans)&emsp;[Questions](#questions)
 
