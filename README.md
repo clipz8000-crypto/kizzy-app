@@ -8,7 +8,7 @@ Kizzy lives on your Windows PC. Tell him to clip that, start a poll or put a son
 
 ### [Download Kizzy, free](https://github.com/clipz8000-crypto/kizzy-app/releases/latest/download/KizzyAI-Setup.exe)
 
-Windows 10 and 11, 22 MB. Version 33.0
+Windows 10 and 11, 22 MB. Version 33.0.1
 
 [Website](https://clipz8000-crypto.github.io/kizzy-app/)&emsp;[Discord](https://discord.gg/CESDuYUrhV)&emsp;[Plans](#plans)&emsp;[Questions](#questions)
 
